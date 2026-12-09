@@ -1,7 +1,7 @@
 KidsConnect
 - Node.js
 - Любой современный браузер (Chrome, Firefox, Edge)
-- 
+
 Установка и запуск
 - Установите зависимости
 - npm install
